@@ -749,7 +749,7 @@ async function onHomeworkFileChosen(input) {
       icon: '📤', title: sameHw ? 'استبدال حلّك' : 'رفع واجب جديد',
       html: sameHw
         ? 'حلّك الحالي لهذا الواجب <b>هيتمسح</b> ويتحط الجديد مكانه.<div class="cf-warn">كمّل؟</div>'
-        : 'تسليمك القديم لواجب «' + escapeHtml(prev.homeworkTitle || '') + '» <b>هيتمسح</b> لما ترفع الواجب الجديد.<div class="cf-warn">ده عشان نوفّر المساحة. كمّل؟</div>',
+        : 'تسليمك القديم لواجب «' + escapeHtml(prev.homeworkTitle || '') + '» <b>هيتمسح</b> لما ترفع الواجب الجديد.<div class="cf-warn"> كمّل؟</div>',
       okText: 'ارفع الجديد', cancelText: 'إلغاء'
     });
     if (!ok) return;
