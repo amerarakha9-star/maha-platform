@@ -10,24 +10,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
 <style>
 :root {
-  --france-blue: #0055A4;
-  --france-blue-light: #E3F2FD;
-  --france-blue-dark: #003366;
+  --france-blue: #5a3e1b;
+  --france-blue-light: #fbf3e3;
+  --france-blue-dark: #3e2a12;
   --white: #FFFFFF;
-  --text-dark: #1A1A2E;
-  --text-muted: #6B7B8D;
+  --text-dark: #2e2011;
+  --text-muted: #7a6a55;
 }
 * { margin:0; padding:0; box-sizing:border-box; font-family:'Cairo', sans-serif; }
 html { width:100%; }
 body { width:100%; min-height:100vh; }
 body {
-  background: linear-gradient(145deg, var(--france-blue-light) 0%, #BBDEFB 100%);
+  background: linear-gradient(145deg, var(--france-blue-light) 0%, #f3ddb0 100%);
   position:relative;
 }
 
 @keyframes fadeInUp { 0%{opacity:0;transform:translateY(30px);} 100%{opacity:1;transform:translateY(0);} }
 @keyframes floatY { 0%,100%{transform:translateY(0px);} 50%{transform:translateY(-10px);} }
-@keyframes pulseGlow { 0%,100%{box-shadow:0 0 20px rgba(0,85,164,0.3);} 50%{box-shadow:0 0 40px rgba(0,85,164,0.6);} }
+@keyframes pulseGlow { 0%,100%{box-shadow:0 0 20px rgba(90,62,27,0.3);} 50%{box-shadow:0 0 40px rgba(90,62,27,0.6);} }
 @keyframes slideInRight { 0%{opacity:0;transform:translateX(50px);} 100%{opacity:1;transform:translateX(0);} }
 @keyframes scaleIn { 0%{opacity:0;transform:scale(0.8);} 100%{opacity:1;transform:scale(1);} }
 @keyframes gradientMove { 0%{background-position:0% 50%;} 50%{background-position:100% 50%;} 100%{background-position:0% 50%;} }
@@ -42,9 +42,9 @@ body {
 
 .blob-bg { position:fixed; inset:0; z-index:0; overflow:hidden; pointer-events:none; }
 .blob { position:absolute; filter:blur(50px); opacity:0.35; animation:blobMove 16s ease-in-out infinite; }
-.blob:nth-child(1){width:38vw;height:38vw;top:-10%;left:-8%;background:radial-gradient(circle at 30% 30%,#A2D9FF,var(--france-blue));}
-.blob:nth-child(2){width:30vw;height:30vw;bottom:-12%;right:-6%;background:radial-gradient(circle at 60% 40%,var(--france-blue-light),#A2D9FF);animation-duration:22s;}
-.blob:nth-child(3){width:26vw;height:26vw;top:35%;right:15%;background:radial-gradient(circle at 40% 60%,#BBDEFB,var(--france-blue));animation-duration:20s;}
+.blob:nth-child(1){width:38vw;height:38vw;top:-10%;left:-8%;background:radial-gradient(circle at 30% 30%,#f0c777,var(--france-blue));}
+.blob:nth-child(2){width:30vw;height:30vw;bottom:-12%;right:-6%;background:radial-gradient(circle at 60% 40%,var(--france-blue-light),#f0c777);animation-duration:22s;}
+.blob:nth-child(3){width:26vw;height:26vw;top:35%;right:15%;background:radial-gradient(circle at 40% 60%,#f3ddb0,var(--france-blue));animation-duration:20s;}
 
 .floating-decor { position:fixed; font-size:50px; opacity:0.08; pointer-events:none; z-index:0; animation:floatY 6s ease-in-out infinite; }
 .floating-decor:nth-child(1){top:5%;left:2%;font-size:70px;color:var(--france-blue);}
@@ -60,7 +60,7 @@ body {
   padding: 16px 30px;
   display: flex; justify-content: space-between; align-items: center;
   flex-wrap: wrap; gap: 12px;
-  box-shadow: 0 4px 30px rgba(0,85,164,0.3);
+  box-shadow: 0 4px 30px rgba(90,62,27,0.3);
   position: sticky; top: 0; z-index: 100; width: 100%;
   border-bottom: 3px solid rgba(255,255,255,0.2);
 }
@@ -120,17 +120,17 @@ body {
 .welcome-section {
   background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
   border-radius: 28px; padding: 30px 40px; margin-bottom: 32px;
-  box-shadow: 0 8px 32px rgba(0,85,164,0.08);
-  border: 1px solid rgba(0,85,164,0.15);
+  box-shadow: 0 8px 32px rgba(90,62,27,0.08);
+  border: 1px solid rgba(90,62,27,0.15);
   transition: all 0.4s ease;
   animation: slideInRight 0.6s ease-out;
 }
 .welcome-section:hover {
   transform: translateY(-3px);
-  box-shadow: 0 16px 48px rgba(0,85,164,0.15);
+  box-shadow: 0 16px 48px rgba(90,62,27,0.15);
   border-color: var(--france-blue);
 }
-.welcome-section h2 { color: #1a2a4a; font-size: 28px; font-weight: 800; }
+.welcome-section h2 { color: #3e2a12; font-size: 28px; font-weight: 800; }
 .welcome-section h2 span { color: var(--france-blue); position: relative; }
 .welcome-section h2 span::after {
   content: '🌟'; font-size: 20px; position: absolute;
@@ -143,7 +143,7 @@ body {
   border-radius: 24px; padding: 20px 28px; margin-bottom: 24px;
   display: flex; align-items: center; gap: 16px;
   color: white;
-  box-shadow: 0 10px 35px rgba(0,85,164,0.35);
+  box-shadow: 0 10px 35px rgba(90,62,27,0.35);
   animation: fadeInUp 0.6s ease-out 0.1s both;
   position: relative; overflow: hidden;
 }
@@ -183,7 +183,7 @@ body {
   background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
   border-radius: 28px; padding: 30px 18px 24px;
   text-align: center;
-  box-shadow: 0 4px 18px rgba(0,85,164,0.06);
+  box-shadow: 0 4px 18px rgba(90,62,27,0.06);
   cursor: pointer;
   transition: all 0.5s cubic-bezier(0.34,1.56,0.64,1);
   border: 2px solid transparent;
@@ -198,14 +198,14 @@ body {
 .icon-card:nth-child(6){animation-delay:0.3s;}
 .icon-card::before {
   content: ''; position: absolute; inset: 0;
-  background: linear-gradient(145deg, var(--france-blue-light), #BBDEFB);
+  background: linear-gradient(145deg, var(--france-blue-light), #f3ddb0);
   opacity: 0; transition: all 0.5s ease; border-radius: 26px;
 }
 .icon-card:hover::before { opacity: 1; }
 .icon-card:hover {
   transform: translateY(-14px) scale(1.03);
   border-color: var(--france-blue);
-  box-shadow: 0 24px 56px rgba(0,85,164,0.2);
+  box-shadow: 0 24px 56px rgba(90,62,27,0.2);
 }
 .icon-card .icon-wrapper {
   width: 80px; height: 80px; margin: 0 auto 14px;
@@ -215,15 +215,15 @@ body {
 }
 .icon-card:hover .icon-wrapper { transform: scale(1.1) rotate(-5deg); }
 .icon-card .icon-wrapper i { font-size: 36px; }
-.icon-card .title { font-weight: 800; color: #1a2a4a; font-size: 16px; position: relative; z-index: 1; transition: all 0.3s ease; }
+.icon-card .title { font-weight: 800; color: #3e2a12; font-size: 16px; position: relative; z-index: 1; transition: all 0.3s ease; }
 .icon-card:hover .title { color: var(--france-blue); }
 .icon-card .sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; position: relative; z-index: 1; font-weight: 500; }
 
-.icon-card.courses .icon-wrapper { background: linear-gradient(135deg, #A29BFE, #6C5CE7); color: white; }
-.icon-card.sessions .icon-wrapper { background: linear-gradient(135deg, #74B9FF, #0984E3); color: white; }
-.icon-card.recorded .icon-wrapper { background: linear-gradient(135deg, #FD79A8, #E84393); color: white; }
+.icon-card.courses .icon-wrapper { background: linear-gradient(135deg, #e5a94a, #8a6230); color: white; }
+.icon-card.sessions .icon-wrapper { background: linear-gradient(135deg, #e5a94a, #7a5528); color: white; }
+.icon-card.recorded .icon-wrapper { background: linear-gradient(135deg, #f0c777, #b07a2a); color: white; }
 .icon-card.homework .icon-wrapper { background: linear-gradient(135deg, #00B894, #00A381); color: white; }
-.icon-card.quiz .icon-wrapper { background: linear-gradient(135deg, #FDCB6E, #F39C12); color: white; }
+.icon-card.quiz .icon-wrapper { background: linear-gradient(135deg, #f0c777, #e5a94a); color: white; }
 .icon-card.my-stage .icon-wrapper { background: linear-gradient(135deg, var(--france-blue), var(--france-blue-dark)); color: white; }
 
 .shine-sweep {
@@ -236,18 +236,18 @@ body {
 
 /* ===== CONTENT LIST ===== */
 .content-list { margin-top: 30px; }
-.content-list h3 { color: #1a2a4a; font-size: 22px; font-weight: 800; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+.content-list h3 { color: #3e2a12; font-size: 22px; font-weight: 800; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
 .content-list .item {
   background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
   border-radius: 20px; padding: 18px 24px; margin-bottom: 14px;
   display: flex; justify-content: space-between; align-items: center;
   border: 2px solid transparent; cursor: pointer;
   transition: all 0.4s cubic-bezier(0.34,1.56,0.64,1);
-  box-shadow: 0 4px 18px rgba(0,85,164,0.06);
+  box-shadow: 0 4px 18px rgba(90,62,27,0.06);
 }
-.content-list .item:hover { transform: translateX(10px) scale(1.01); border-color: var(--france-blue); box-shadow: 0 12px 40px rgba(0,85,164,0.15); }
+.content-list .item:hover { transform: translateX(10px) scale(1.01); border-color: var(--france-blue); box-shadow: 0 12px 40px rgba(90,62,27,0.15); }
 .content-list .item .info { flex: 1; }
-.content-list .item .info h4 { color: #1a2a4a; font-size: 16px; font-weight: 800; }
+.content-list .item .info h4 { color: #3e2a12; font-size: 16px; font-weight: 800; }
 .content-list .item .info p { color: var(--text-muted); font-size: 13px; margin-top: 4px; }
 .content-list .item .info .badge { display: inline-block; background: var(--france-blue-light); color: var(--france-blue); padding: 2px 14px; border-radius: 60px; font-size: 11px; font-weight: 700; margin-top: 6px; }
 .content-list .item .action-btn {
@@ -256,18 +256,18 @@ body {
   font-weight: 700; font-size: 13px; cursor: pointer;
   transition: all 0.3s ease; font-family: inherit;
 }
-.content-list .item .action-btn:hover { transform: scale(1.05); box-shadow: 0 6px 20px rgba(0,85,164,0.3); }
+.content-list .item .action-btn:hover { transform: scale(1.05); box-shadow: 0 6px 20px rgba(90,62,27,0.3); }
 .content-list .empty-state {
   text-align: center; padding: 40px 20px;
   background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
   border-radius: 24px; color: var(--text-muted);
 }
 .content-list .empty-state .icon { font-size: 50px; margin-bottom: 12px; }
-.content-list .empty-state h4 { color: #1a2a4a; margin-bottom: 6px; }
+.content-list .empty-state h4 { color: #3e2a12; margin-bottom: 6px; }
 
 .footer-note {
   text-align: center; color: var(--text-muted); margin-top: 45px;
-  font-size: 14px; border-top: 2px solid rgba(0,85,164,0.15);
+  font-size: 14px; border-top: 2px solid rgba(90,62,27,0.15);
   padding-top: 22px; font-weight: 500;
 }
 .footer-note span { color: var(--france-blue); font-weight: 700; }
@@ -282,10 +282,10 @@ body {
   pointer-events: auto; min-width: 220px; max-width: 340px;
   background: rgba(255,255,255,0.95); backdrop-filter: blur(14px);
   border-radius: 18px; padding: 14px 20px;
-  box-shadow: 0 14px 40px rgba(0,85,164,0.28);
-  border: 1px solid rgba(0,85,164,0.35);
+  box-shadow: 0 14px 40px rgba(90,62,27,0.28);
+  border: 1px solid rgba(90,62,27,0.35);
   display: flex; align-items: center; gap: 10px;
-  font-weight: 700; font-size: 14px; color: #1a2a4a;
+  font-weight: 700; font-size: 14px; color: #3e2a12;
   animation: toastIn 0.5s cubic-bezier(0.34,1.56,0.64,1);
   border-right: 5px solid var(--france-blue);
 }
@@ -338,7 +338,7 @@ body.__pro_ready { animation: pageFadeIn .7s ease both; }
   100% { background-position: 200% 50%; }
 }
 .welcome-section h2 span {
-  background: linear-gradient(90deg, var(--france-blue) 0%, #7ec8ff 25%, var(--france-blue) 50%, #7ec8ff 75%, var(--france-blue) 100%);
+  background: linear-gradient(90deg, var(--france-blue) 0%, #e5a94a 25%, var(--france-blue) 50%, #e5a94a 75%, var(--france-blue) 100%);
   background-size: 300% auto;
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: transparent;
@@ -366,7 +366,7 @@ button, .btn-primary, .choice-btn, .btn-logout, .icon-card {
 
 @keyframes glowPulseSoft {
   0%,100% { box-shadow: 0 0 0 rgba(0,0,0,0); }
-  50% { box-shadow: 0 0 28px rgba(0,85,164,.2); }
+  50% { box-shadow: 0 0 28px rgba(90,62,27,.2); }
 }
 .btn-primary, .choice-btn { animation: glowPulseSoft 3.2s ease-in-out infinite; }
 
@@ -418,12 +418,12 @@ input:focus, select:focus, textarea:focus {
 html{overflow-x:hidden;}
 body{overflow-x:visible;}
 ::-webkit-scrollbar{width:12px;height:12px;}
-::-webkit-scrollbar-track{background:#E3F2FD;border-radius:12px;}
-::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#0055A4,#003366);border-radius:12px;border:3px solid #E3F2FD;min-height:48px;}
-::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#003366,#003366);}
+::-webkit-scrollbar-track{background:#fbf3e3;border-radius:12px;}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#5a3e1b,#3e2a12);border-radius:12px;border:3px solid #fbf3e3;min-height:48px;}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#3e2a12,#3e2a12);}
 ::-webkit-scrollbar-corner{background:transparent;}
-@supports not selector(::-webkit-scrollbar){ *{scrollbar-width:thin;scrollbar-color:#0055A4 #E3F2FD;} }
-::selection{background:rgba(0,85,164,.35);color:inherit;}
+@supports not selector(::-webkit-scrollbar){ *{scrollbar-width:thin;scrollbar-color:#5a3e1b #fbf3e3;} }
+::selection{background:rgba(90,62,27,.35);color:inherit;}
 
 /* ===== رفع الواجبات + أزرار متعددة ===== */
 .content-list .item { gap: 12px; flex-wrap: wrap; }
@@ -431,30 +431,27 @@ body{overflow-x:visible;}
 .content-list .item .action-btn.upload { background: linear-gradient(135deg, #00b894, #00836a); }
 .content-list .item .action-btn.upload:hover { box-shadow: 0 6px 20px rgba(0,184,148,0.35); }
 .content-list .item .action-btn.danger { background: linear-gradient(135deg, #ff6b6b, #c0392b); }
+.content-list .item .action-btn.upload.locked { background: linear-gradient(135deg,#B8A98C,#8E7B58); cursor: not-allowed; opacity: .85; }
+.content-list .item .badge.wait { background: #FFF8E1; color: #8A5A00; }
 .content-list .item .badge.done { background: #E8F5E9; color: #2E7D32; margin-right: 5px; }
-.content-list .badge.rv { display: inline-block; padding: 2px 14px; border-radius: 60px; font-size: 11px; font-weight: 800; margin-top: 6px; margin-right: 5px; }
-.content-list .badge.rv-pending  { background: #FFF3CD; color: #8a5a00; }
-.content-list .badge.rv-accepted { background: #C8E6C9; color: #1B5E20; }
-.content-list .badge.rv-redo     { background: #FFCDD2; color: #B71C1C; }
-.content-list .sub-line.rv-note  { color: #B71C1C; font-weight: 700; }
 .content-list .sub-card {
   background: rgba(255,255,255,0.95); border-radius: 20px; padding: 16px 22px; margin-bottom: 18px;
   display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-  border: 2px dashed #90CAF9; box-shadow: 0 4px 18px rgba(0,85,164,0.06);
+  border: 2px dashed #e8c078; box-shadow: 0 4px 18px rgba(90,62,27,0.06);
 }
 .content-list .sub-card:not(.empty) { border-style: solid; border-color: #A5D6A7; background: #F4FBF5; }
 .content-list .sub-card .sub-ic { font-size: 28px; }
 .content-list .sub-card .sub-info { flex: 1; min-width: 180px; }
-.content-list .sub-card .sub-info h4 { color: #1a2a4a; font-size: 15px; font-weight: 800; }
+.content-list .sub-card .sub-info h4 { color: #3e2a12; font-size: 15px; font-weight: 800; }
 .content-list .sub-card .sub-info p { color: var(--text-muted); font-size: 12.5px; margin-top: 3px; line-height: 1.8; word-break: break-word; }
 .content-list .sub-card .action-btn {
   background: linear-gradient(135deg, #ff6b6b, #c0392b); color: white; border: none; padding: 8px 18px;
   border-radius: 60px; font-weight: 700; font-size: 13px; cursor: pointer; font-family: inherit;
 }
 .content-list .item .sub-line { margin-top:8px; padding:6px 12px; border-radius:12px; background:#E8F5E9; color:#1B5E20; font-size:12.5px; font-weight:700; line-height:1.8; word-break:break-word; }
-.content-list .item .action-btn.view { background: linear-gradient(135deg, #0984E3, #0055A4); }
-.content-list .item .action-btn.dl { background: linear-gradient(135deg, #6C5CE7, #4834d4); }
-.cf-overlay{--cf-main:#0055A4;--cf-dark:#003366;--cf-soft:#E3F2FD;}
+.content-list .item .action-btn.view { background: linear-gradient(135deg, #7a5528, #5a3e1b); }
+.content-list .item .action-btn.dl { background: linear-gradient(135deg, #8a6230, #3e2a12); }
+.cf-overlay{--cf-main:#5a3e1b;--cf-dark:#3e2a12;--cf-soft:#fbf3e3;}
 
 /* ===== مودال التأكيد (بديل confirm) ===== */
 .cf-overlay{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.5);backdrop-filter:blur(5px);}
@@ -462,7 +459,7 @@ body{overflow-x:visible;}
 .cf-box{background:#fff;border-radius:28px;max-width:430px;width:100%;max-height:90vh;overflow-y:auto;padding:30px 26px 24px;text-align:center;box-shadow:0 25px 60px rgba(0,0,0,.3);animation:cfPop .35s cubic-bezier(.34,1.56,.64,1);}
 .cf-icon{width:68px;height:68px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;background:var(--cf-soft);}
 .cf-box h3{font-size:21px;font-weight:800;color:var(--cf-dark);margin-bottom:10px;}
-.cf-text{color:#4a5568;font-size:14.5px;font-weight:600;line-height:1.9;}
+.cf-text{color:#5e4b33;font-size:14.5px;font-weight:600;line-height:1.9;}
 .cf-text ul{list-style:none;margin:12px 0 4px;padding:0;text-align:right;}
 .cf-text li{background:var(--cf-soft);border-radius:12px;padding:8px 14px;margin-bottom:6px;font-size:14px;}
 .cf-text .cf-warn{background:#FFF8E1;color:#8a5a00;border:1px solid #FFE3A3;border-radius:12px;padding:8px 12px;margin-top:10px;font-size:13px;}
@@ -470,9 +467,9 @@ body{overflow-x:visible;}
 .cf-btn{flex:1;padding:13px 10px;border:none;border-radius:60px;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease;}
 .cf-btn:hover{transform:translateY(-2px);}
 .cf-btn:focus-visible{outline:3px solid var(--cf-main);outline-offset:2px;}
-.cf-no{background:#EEF1F5;color:#4a5568;}
+.cf-no{background:#EEF1F5;color:#5e4b33;}
 .cf-ok{background:linear-gradient(135deg,var(--cf-main),var(--cf-dark));color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);}
-.cf-ok.danger{background:linear-gradient(135deg,#EF4135,#B71C1C);}
+.cf-ok.danger{background:linear-gradient(135deg,#d9992f,#8a5a14);}
 @keyframes cfFade{0%{opacity:0;}100%{opacity:1;}}
 @keyframes cfPop{0%{opacity:0;transform:scale(.8);}100%{opacity:1;transform:scale(1);}}
 </style>
@@ -508,8 +505,8 @@ body{overflow-x:visible;}
 <!-- ===== MAIN ===== -->
 <div class="main-content">
   <div class="welcome-section">
-    <h2>👋 مرحباً بك، <span id="welcomeName">طالب</span></h2>
-    <p>📌 من الأيقونات أدناه يمكن الوصول إلى المحتوى والخدمات</p>
+    <h2>👋 مرحباً بكَ، <span id="welcomeName">طالب</span></h2>
+    <p>📌 اختر من الأيقونات أدناه للوصول إلى المحتوى والخدمات</p>
   </div>
 
   <!-- ===== MY STAGE BANNER ===== -->
@@ -532,7 +529,7 @@ body{overflow-x:visible;}
     <h3 id="contentTitle">📚 المحتوى</h3>
     <div id="contentItems"></div>
   </div>
-  <input type="file" id="hwFileInput" accept=".pdf,application/pdf" style="display:none;" onchange="onHomeworkFileChosen(this)" />
+  <input type="file" id="hwFileInput" accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/*" multiple style="display:none;" onchange="onHomeworkFileChosen(this)" />
 
   <div class="footer-note">
     <a href="https://www.facebook.com/share/1Go7UTZ6hu/" target="_blank" rel="noopener noreferrer" class="fb-link"><i class="fab fa-facebook"></i> تابعنا على فيسبوك</a> — <span>تعليم الفرنسية بكل حب</span> 🌸
@@ -594,7 +591,7 @@ function getContent() {
   const d = serverData || {};
   const grade = (currentStudent && (currentStudent.gradeShort || currentStudent.grade)) || '';
   return {
-    stage: d.content || [],          // "محتوى مرحلتي" = الروابط اللي بترفعها المعلمة من أيقونة المحتوى
+    stage: [],
     lessons: d.lessons || [],
     homework: d.homework || [],
     quiz: d.quiz || [],
@@ -630,7 +627,7 @@ async function loadUserData() {
   try {
     await fetchData();
   } catch (e) {
-    document.getElementById('stageValue').textContent = 'تعذّر التحميل — برجاء تحديث الصفحة';
+    document.getElementById('stageValue').textContent = 'تعذّر التحميل — حدّثي الصفحة';
     showToast('⚠️ ' + escapeHtml(e.message), 'error');
     return;
   }
@@ -709,18 +706,21 @@ function openExternal(url) {
   window.open(u, '_blank', 'noopener,noreferrer');
 }
 
-/* ===== تسليم الواجبات: PDF فقط — تسليم واحد بس للطالب (الجديد بيمسح القديم)، والملف بيتسجّل باسمه ===== */
+/* ===== تسليم الواجبات: PDF أو صورة — تسليم واحد بس للطالب (الجديد بيمسح القديم بعد ما الميس تشوفه)، والملف بيتسجّل باسمه ===== */
 const MAX_FILE_BYTES = 5 * 1024 * 1024; // 5MB
 let pendingHwId = null;
 let busy = false;
 
 function getMySubmissions() { return (serverData && serverData.submissions) || []; }
-const REVIEW_LABEL = { pending: '⏳ قيد المراجعة', accepted: '✅ تم القبول', redo: '🔁 يحتاج إعادة' };
-function reviewOf(sub) { return sub && REVIEW_LABEL[sub.review] ? sub.review : 'pending'; }
 function getSubFor(hwId) { return getMySubmissions().find(s => String(s.homeworkId) === String(hwId)) || null; }
 
 function startHomeworkUpload(hwId) {
-  if (busy) { showToast('⏳ برجاء الانتظار حتى تنتهي العملية الحالية', 'info'); return; }
+  if (busy) { showToast('⏳ استني لحد ما العملية الحالية تخلص', 'info'); return; }
+  const prev0 = getMySubmissions()[0];
+  if (prev0 && String(prev0.homeworkId) !== String(hwId) && !prev0.viewed) {
+    showToast('⏳ الميس لسه ماشافتش واجبك القديم. استني لما تشوفه وبعدها تقدر ترفع الجديد', 'info', { duration: 5000 });
+    return;
+  }
   pendingHwId = hwId;
   const inp = document.getElementById('hwFileInput');
   inp.value = '';
@@ -728,41 +728,45 @@ function startHomeworkUpload(hwId) {
 }
 
 async function onHomeworkFileChosen(input) {
-  const file = input.files && input.files[0];
+  const files = Array.from(input.files || []);
   input.value = '';
   const hwId = pendingHwId;
   pendingHwId = null;
-  if (!file || hwId === null) return;
+  if (!files.length || hwId === null) return;
 
-  const ext = (file.name.split('.').pop() || '').toLowerCase();
-  if (ext !== 'pdf' || (file.type && file.type !== 'application/pdf')) {
-    showToast('مسموح برفع ملف PDF فقط 📄', 'error'); return;
-  }
-  if (file.size > MAX_FILE_BYTES) {
-    showToast('الملف أكبر من 5 ميجا. برجاء تصغير حجمه ثم إعادة المحاولة', 'error'); return;
-  }
+  const okType = f => {
+    const ext = (f.name.split('.').pop() || '').toLowerCase();
+    return ['pdf', 'jpg', 'jpeg', 'png', 'webp'].includes(ext) || /^(image\/(jpeg|png|webp)|application\/pdf)$/.test(f.type || '');
+  };
+  if (!files.every(okType)) { showToast('مسموح برفع PDF أو صور (JPG / PNG) فقط 📄🖼️', 'error'); return; }
+  if (files.some(f => f.size > 25 * 1024 * 1024)) { showToast('في ملف كبير قوي، اختار ملف أصغر وحاول تاني', 'error'); return; }
 
-  // لو عنده تسليم لواجب تاني: نأكد إن الجديد هيمسحه
+  // لو عنده تسليم قديم: نأكد إن الجديد هيمسحه
   const prev = getMySubmissions()[0];
-  if (prev && String(prev.homeworkId) !== String(hwId)) {
+  if (prev) {
+    const sameHw = String(prev.homeworkId) === String(hwId);
     const ok = await confirmDialog({
-      icon: '📤', title: 'رفع واجب جديد',
-      html: 'التسليم الحالي لواجب «' + escapeHtml(prev.homeworkTitle || '') + '» <b>سيتم مسحه</b> عند رفع الواجب الجديد.<div class="cf-warn">ده لتوفير المساحة. هل تريد المتابعة؟</div>',
-      okText: 'رفع الواجب الجديد', cancelText: 'إلغاء'
+      icon: '📤', title: sameHw ? 'استبدال حلّك' : 'رفع واجب جديد',
+      html: sameHw
+        ? 'حلّك الحالي لهذا الواجب <b>هيتمسح</b> ويتحط الجديد مكانه.<div class="cf-warn">كمّل؟</div>'
+        : 'تسليمك القديم لواجب «' + escapeHtml(prev.homeworkTitle || '') + '» <b>هيتمسح</b> لما ترفع الواجب الجديد.<div class="cf-warn">ده عشان نوفّر المساحة. كمّل؟</div>',
+      okText: 'ارفع الجديد', cancelText: 'إلغاء'
     });
     if (!ok) return;
   }
 
   busy = true;
   const hadPrev = !!prev;
-  showToast('⏳ جاري رفع الواجب، برجاء الانتظار...', 'info');
+  showToast('⏳ جاري تجهيز ورفع الواجب، استنى لحظات...', 'info', { duration: 5000 });
   try {
-    await API.submitHomework(hwId, file);
+    const toSend = await prepareHomeworkFiles(files, MAX_FILE_BYTES);   // صور كتير ← PDF واحد
+    if (toSend.size > MAX_FILE_BYTES) throw new Error('الملف أكبر من 5 ميجا، صغّر حجمه وحاول تاني');
+    await API.submitHomework(hwId, toSend);
     await fetchData();
-    showToast(hadPrev ? '✅ تم رفع الواجب الجديد وحذف تسليمك السابق' : '✅ تم رفع الواجب باسمك بنجاح', 'success');
+    showToast(hadPrev ? '✅ تم رفع الواجب وحذف تسليمك السابق' : '✅ تم رفع الواجب باسمك بنجاح', 'success');
     showContent('homework', true);
   } catch (e) {
-    showToast('⚠️ ' + escapeHtml(e.message), 'error');
+    showToast('⚠️ ' + escapeHtml(e.message), 'error', { duration: 5000 });
   } finally {
     busy = false;
   }
@@ -781,7 +785,7 @@ async function deleteMySubmission(hwId) {
   if (busy) return;
   const ok = await confirmDialog({
     icon: '🗑️', title: 'حذف التسليم',
-    text: 'هل تريد حذف حلّك لهذا الواجب؟ يمكنك رفع حل جديد بعدها.',
+    text: 'هل تريد حذف حلّك لهذا الواجب؟ تقدر ترفع حل جديد بعدها.',
     okText: 'حذف التسليم', cancelText: 'إلغاء', danger: true
   });
   if (!ok) return;
@@ -803,10 +807,12 @@ function hwSummaryHtml(list) {
   const sub = getMySubmissions()[0];
   const nm = currentStudent && currentStudent.name ? escapeHtml(currentStudent.name) : '';
   if (!sub) {
-    return `<div class="sub-card empty"><div class="sub-ic">📎</div><div class="sub-info"><h4>لا يوجد واجب مُسلَّم بعد</h4><p>يُرفع الحل بصيغة <b>PDF فقط</b> (حتى 5 ميجا). الملف بيتسجّل باسمك تلقائياً${nm ? ': <b>' + nm + '</b>' : ''}.</p></div></div>`;
+    return `<div class="sub-card empty"><div class="sub-ic">📎</div><div class="sub-info"><h4>لم ترفع أي واجب بعد</h4><p>ارفع حلّك <b>PDF أو صورة / أكتر من صورة</b> (بتتجمّع في ملف واحد، حتى 5 ميجا). الملف بيتسجّل باسمك تلقائياً${nm ? ': <b>' + nm + '</b>' : ''}.</p></div></div>`;
   }
-  const rv = reviewOf(sub);
-  return `<div class="sub-card"><div class="sub-ic">${rv === 'accepted' ? '🎉' : rv === 'redo' ? '🔁' : '⏳'}</div><div class="sub-info"><h4>تسليمك الحالي: ${escapeHtml(sub.homeworkTitle || '')}</h4><p><span class="badge rv rv-${rv}">${REVIEW_LABEL[rv]}</span><br>📎 ${escapeHtml(sub.fileName)}<br>⚠️ رفع واجب جديد هيمسح هذا التسليم تلقائياً لتوفير المساحة.</p></div></div>`;
+  const state = sub.viewed
+    ? '👁️ الميس شافت واجبك — تقدر تستبدله، أو ترفع الواجب الجديد (والقديم هيتمسح تلقائياً).'
+    : '⏳ في انتظار الميس تشوف واجبك — تقدر تمسحه وترفعه تاني، ولو في واجب جديد هترفعه بعد ما تشوفه.';
+  return `<div class="sub-card"><div class="sub-ic">${sub.viewed ? '✅' : '⏳'}</div><div class="sub-info"><h4>تسليمك الحالي: ${escapeHtml(sub.homeworkTitle || '')}</h4><p>📎 ${escapeHtml(sub.fileName)}<br>${state}</p></div></div>`;
 }
 
 /* ===== عرض المحتوى ===== */
@@ -816,19 +822,23 @@ function itemHtml(item, type) {
   const sub = type === 'homework' ? getSubFor(item.id) : null;
   const subDate = sub && sub.date && !isNaN(new Date(sub.date)) ? new Date(sub.date).toLocaleDateString('ar-EG') : '';
   const hid = escapeHtml(item.id);
+  const anySub = getMySubmissions()[0] || null;
+  const hasAnySub = !!anySub;
+  const locked = !!anySub && String(anySub.homeworkId) !== String(item.id) && !anySub.viewed;   // القفل بس لو بيرفع واجب مختلف والقديم لسه ماتشافش
   return `
     <div class="item" data-url="${escapeHtml(url)}">
       <div class="info">
         <h4>${escapeHtml(item.title)}</h4>
         <p>${escapeHtml(item.desc || item.grade || '')}</p>
         ${dateTxt ? `<span class="badge">📅 ${dateTxt}</span>` : ''}
-        ${sub ? `<span class="badge done">✅ تم التسليم</span><span class="badge rv rv-${reviewOf(sub)}">${REVIEW_LABEL[reviewOf(sub)]}</span>` : ''}
-        ${sub && reviewOf(sub) === 'redo' ? `<div class="sub-line rv-note">🔁 المعلمة طلبت إعادة الحل — يمكن رفعه من جديد بزر «استبدال حلّي».</div>` : ''}
+        ${sub ? (sub.viewed ? `<span class="badge done">👁️ الميس شافته</span>` : `<span class="badge done">✅ تم التسليم</span> <span class="badge wait">⏳ في انتظار الميس</span>`) : ''}
         ${sub ? `<div class="sub-line">📎 ${escapeHtml(sub.fileName)}${subDate ? ' • 📅 ' + subDate : ''}</div>` : ''}
       </div>
       <div class="btns">
-        <button type="button" class="action-btn" data-act="open">${url ? '🔗 فتح' : '👁️ عرض'}</button>
-        ${type === 'homework' ? `<button type="button" class="action-btn upload" data-act="upload" data-id="${hid}">📤 ${sub ? 'استبدال حلّي' : 'رفع حلّي (PDF)'}</button>` : ''}
+        ${(type === 'homework' && !url) ? '' : `<button type="button" class="action-btn" data-act="open">${url ? '🔗 فتح' : '👁️ عرض'}</button>`}
+        ${type === 'homework' ? (locked
+            ? `<button type="button" class="action-btn upload locked" data-act="upload" data-id="${hid}" title="الميس لسه ماشافتش واجبك القديم">🔒 في انتظار الميس</button>`
+            : `<button type="button" class="action-btn upload" data-act="upload" data-id="${hid}">📤 ${sub ? 'استبدال حلّي' : 'رفع حلّي (PDF / صور)'}</button>`) : ''}
         ${sub ? `<button type="button" class="action-btn view" data-act="view-sub" data-id="${hid}">👁️ عرض حلّي</button>
                  <button type="button" class="action-btn dl" data-act="dl-sub" data-id="${hid}">📥 تحميل</button>
                  <button type="button" class="action-btn danger" data-act="del-sub" data-id="${hid}">🗑️ حذف</button>` : ''}
@@ -922,18 +932,18 @@ function confirmDialog(o) {
 async function handleLogout() {
   const ok = await confirmDialog({
     icon: '🚪', title: 'تسجيل الخروج',
-    text: 'هل تريد تسجيل الخروج؟',
+    text: 'هل أنت متأكد إنك عاوز تسجّل خروج؟',
     okText: 'تسجيل الخروج', cancelText: 'البقاء في الموقع'
   });
   if (ok) {
     clearToken();
-    safeRemove('currentUser');
-    safeRemove('userRole');
+    localStorage.removeItem('currentUser');
+    localStorage.removeItem('userRole');
     window.location.href = 'index.html';
   }
 }
 
-/* لما الطالب يرجع للتبويب: نحدّث المحتوى (واجبات/حصص جديدة) من غير ما تعمل refresh */
+/* لما الطالبة ترجع للتبويب: نحدّث المحتوى (واجبات/حصص جديدة) من غير ما تعمل refresh */
 document.addEventListener('visibilitychange', async () => {
   if (document.visibilityState !== 'visible' || busy || !currentStudent) return;
   if (Date.now() - lastFetch < 30000) return;

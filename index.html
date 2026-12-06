@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>منصة Mme Maha Gafar التعليمية | الرئيسية</title>
 <meta name="description" content="منصة Mme Maha Gafar التعليمية لتعلّم اللغة الفرنسية لكل المراحل: دروس وواجبات واختبارات وجروبات واتساب مع الميس مها." />
-<meta name="theme-color" content="#0055A4" />
+<meta name="theme-color" content="#5a3e1b" />
 <link rel="icon" type="image/png" href="logo.png" />
 <link rel="apple-touch-icon" href="logo.png" />
 <!-- معاينة اللينك على واتساب وفيسبوك: بدّلي YOUR-SITE.vercel.app برابط موقعك الفعلي (لازم رابط كامل) -->
@@ -30,15 +30,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
 <style>
 :root {
-  --france-blue: #0055A4;
-  --france-blue-light: #E3F2FD;
-  --france-blue-dark: #003366;
-  --france-red: #EF4135;
-  --france-red-light: #FFEBEE;
-  --france-red-dark: #B71C1C;
+  --france-blue: #5a3e1b;
+  --france-blue-light: #fbf3e3;
+  --france-blue-dark: #3e2a12;
+  --france-red: #d9992f;
+  --france-red-light: #fbf3e3;
+  --france-red-dark: #8a5a14;
   --white: #FFFFFF;
-  --text-dark: #1A1A2E;
-  --text-muted: #6B7B8D;
+  --text-dark: #2e2011;
+  --text-muted: #7a6a55;
 }
 * { margin:0; padding:0; box-sizing:border-box; font-family:'Cairo', sans-serif; }
 html { width:100%; scrollbar-gutter:stable; }
@@ -52,7 +52,7 @@ body {
 @keyframes fadeInUp { 0%{opacity:0;transform:translateY(30px);} 100%{opacity:1;transform:translateY(0);} }
 @keyframes floatY { 0%,100%{transform:translateY(0px);} 50%{transform:translateY(-12px);} }
 @keyframes spinBorder { 0%{transform:rotate(0deg);} 100%{transform:rotate(360deg);} }
-@keyframes borderGlow { 0%,100%{border-color:rgba(0,85,164,0.3);} 50%{border-color:rgba(0,85,164,0.8);} }
+@keyframes borderGlow { 0%,100%{border-color:rgba(90,62,27,0.3);} 50%{border-color:rgba(90,62,27,0.8);} }
 @keyframes sparkle { 0%,100%{opacity:1;transform:scale(1) rotate(0deg);} 50%{opacity:0.5;transform:scale(1.3) rotate(180deg);} }
 @keyframes blobMove {
   0%,100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:42% 58% 65% 35%/45% 40% 60% 55%;}
@@ -71,9 +71,9 @@ body {
 
 .blob-bg { position:fixed; inset:0; z-index:0; overflow:hidden; pointer-events:none; }
 .blob { position:absolute; filter:blur(50px); opacity:0.25; animation:blobMove 16s ease-in-out infinite; }
-.blob:nth-child(1){width:38vw;height:38vw;top:-10%;left:-8%;background:radial-gradient(circle at 30% 30%,#A2D9FF,var(--france-blue));animation-duration:18s;}
-.blob:nth-child(2){width:30vw;height:30vw;bottom:-12%;right:-6%;background:radial-gradient(circle at 60% 40%,#FFD1DC,var(--france-red));animation-duration:22s;animation-delay:-6s;}
-.blob:nth-child(3){width:26vw;height:26vw;top:35%;right:15%;background:radial-gradient(circle at 40% 60%,var(--france-blue-light),#A2D9FF);animation-duration:20s;animation-delay:-10s;}
+.blob:nth-child(1){width:38vw;height:38vw;top:-10%;left:-8%;background:radial-gradient(circle at 30% 30%,#f0c777,var(--france-blue));animation-duration:18s;}
+.blob:nth-child(2){width:30vw;height:30vw;bottom:-12%;right:-6%;background:radial-gradient(circle at 60% 40%,#f3ddb0,var(--france-red));animation-duration:22s;animation-delay:-6s;}
+.blob:nth-child(3){width:26vw;height:26vw;top:35%;right:15%;background:radial-gradient(circle at 40% 60%,var(--france-blue-light),#f0c777);animation-duration:20s;animation-delay:-10s;}
 
 .container {
   background: rgba(255,255,255,0.95);
@@ -81,26 +81,26 @@ body {
   border-radius: 40px;
   padding: 50px 40px 45px;
   max-width: 560px; width:100%;
-  box-shadow: 0 25px 60px rgba(0,85,164,0.15), 0 10px 30px rgba(239,65,53,0.1), inset 0 1px 3px rgba(255,255,255,0.8);
+  box-shadow: 0 25px 60px rgba(90,62,27,0.15), 0 10px 30px rgba(229,169,74,0.1), inset 0 1px 3px rgba(255,255,255,0.8);
   border: 1px solid rgba(255,255,255,0.6);
   position: relative; z-index: 2;
   animation: floatIn 0.8s cubic-bezier(0.34,1.56,0.64,1);
   text-align: center;
   transition: all 0.5s ease;
 }
-.container:hover { box-shadow: 0 30px 70px rgba(0,85,164,0.25), 0 15px 40px rgba(239,65,53,0.15); }
+.container:hover { box-shadow: 0 30px 70px rgba(90,62,27,0.25), 0 15px 40px rgba(229,169,74,0.15); }
 
 .logo-wrapper {
   display: inline-block;
   background: linear-gradient(135deg, var(--france-blue), var(--france-blue-dark));
   border-radius: 50%; padding: 12px;
-  box-shadow: 0 8px 25px rgba(0,85,164,0.35);
+  box-shadow: 0 8px 25px rgba(90,62,27,0.35);
   transition: all 0.5s cubic-bezier(0.34,1.56,0.64,1);
   cursor: pointer; position: relative;
 }
 .logo-wrapper::after {
   content:''; position:absolute; inset:-5px; border-radius:50%;
-  border:3px solid rgba(0,85,164,0.3);
+  border:3px solid rgba(90,62,27,0.3);
   animation: borderGlow 2s ease-in-out infinite;
 }
 .logo-wrapper::before {
@@ -137,11 +137,11 @@ p.subtitle { color:var(--text-muted); font-size:14px; font-weight:500; margin-to
   transition: all 0.4s cubic-bezier(0.34,1.56,0.64,1);
   position: relative; overflow: hidden; color: white;
 }
-.choice-btn.student { background: linear-gradient(135deg, var(--france-blue), var(--france-blue-dark)); box-shadow: 0 6px 25px rgba(0,85,164,0.35); }
-.choice-btn.teacher { background: linear-gradient(135deg, var(--france-red), var(--france-red-dark)); box-shadow: 0 6px 25px rgba(239,65,53,0.35); }
+.choice-btn.student { background: linear-gradient(135deg, var(--france-blue), var(--france-blue-dark)); box-shadow: 0 6px 25px rgba(90,62,27,0.35); }
+.choice-btn.teacher { background: linear-gradient(135deg, var(--france-red), var(--france-red-dark)); box-shadow: 0 6px 25px rgba(229,169,74,0.35); }
 .choice-btn:hover { transform: translateY(-4px) scale(1.02); }
-.choice-btn.student:hover { box-shadow: 0 10px 35px rgba(0,85,164,0.5); }
-.choice-btn.teacher:hover { box-shadow: 0 10px 35px rgba(239,65,53,0.5); }
+.choice-btn.student:hover { box-shadow: 0 10px 35px rgba(90,62,27,0.5); }
+.choice-btn.teacher:hover { box-shadow: 0 10px 35px rgba(229,169,74,0.5); }
 .choice-btn:active { transform: scale(0.98); }
 .choice-btn i { font-size: 22px; }
 
@@ -172,7 +172,7 @@ body.__pro_ready { animation: pageFadeIn .7s ease both; }
   100% { background-position: 200% 50%; }
 }
 h1.title span {
-  background: linear-gradient(90deg, var(--france-blue) 0%, #7ec8ff 25%, var(--france-blue) 50%, #7ec8ff 75%, var(--france-blue) 100%);
+  background: linear-gradient(90deg, var(--france-blue) 0%, #e5a94a 25%, var(--france-blue) 50%, #e5a94a 75%, var(--france-blue) 100%);
   background-size: 300% auto;
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: transparent;
@@ -200,7 +200,7 @@ button, .btn-primary, .choice-btn, .btn-logout, .icon-card {
 
 @keyframes glowPulseSoft {
   0%,100% { box-shadow: 0 0 0 rgba(0,0,0,0); }
-  50% { box-shadow: 0 0 28px rgba(0,85,164,.2); }
+  50% { box-shadow: 0 0 28px rgba(90,62,27,.2); }
 }
 .btn-primary, .choice-btn { animation: glowPulseSoft 3.2s ease-in-out infinite; }
 
@@ -227,12 +227,12 @@ input:focus, select:focus, textarea:focus {
 html{overflow-x:hidden;}
 body{overflow-x:visible;}
 ::-webkit-scrollbar{width:12px;height:12px;}
-::-webkit-scrollbar-track{background:#E3F2FD;border-radius:12px;}
-::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#0055A4,#003366);border-radius:12px;border:3px solid #E3F2FD;min-height:48px;}
-::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#003366,#003366);}
+::-webkit-scrollbar-track{background:#fbf3e3;border-radius:12px;}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#5a3e1b,#3e2a12);border-radius:12px;border:3px solid #fbf3e3;min-height:48px;}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#3e2a12,#3e2a12);}
 ::-webkit-scrollbar-corner{background:transparent;}
-@supports not selector(::-webkit-scrollbar){ *{scrollbar-width:thin;scrollbar-color:#0055A4 #E3F2FD;} }
-::selection{background:rgba(0,85,164,.35);color:inherit;}
+@supports not selector(::-webkit-scrollbar){ *{scrollbar-width:thin;scrollbar-color:#5a3e1b #fbf3e3;} }
+::selection{background:rgba(90,62,27,.35);color:inherit;}
 
 /* ===== French flag (SVG: shows on every device, incl. Windows) ===== */
 .fr-flag{display:inline-block;width:1.45em;height:.97em;vertical-align:-.17em;border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.25),0 0 0 1px rgba(0,0,0,.08);margin-inline:.2em}
@@ -253,12 +253,12 @@ body{overflow-x:visible;}
 .rtec-credit .rtec-logo{width:84px;height:44px;flex-shrink:0;object-fit:contain;padding-right:14px;border-right:1px solid #d9dde6;box-sizing:content-box;}
 .rtec-credit .rtec-text{display:flex;flex-direction:column;gap:2px;text-align:left;}
 .rtec-credit .rtec-line1{font-size:13px;font-weight:800;color:#2b3445;}
-.rtec-credit .rtec-line2{font-size:11.5px;font-weight:600;color:#6B7B8D;}
+.rtec-credit .rtec-line2{font-size:11.5px;font-weight:600;color:#7a6a55;}
 .rtec-logo-link{display:flex;flex-shrink:0;cursor:pointer;transition:transform .25s ease,opacity .25s ease;}
 .rtec-logo-link:hover{transform:scale(1.06);opacity:.9;}
-.rtec-link{color:#0055A4 !important;font-weight:900;text-decoration:none;transition:opacity .2s;}
-.rtec-link:hover{opacity:.75;text-decoration:underline;}
-.rtec-copy{font-size:11.5px;color:#6B7B8D;font-weight:600;direction:ltr;text-align:center;animation:fadeInUp 1s ease-out .9s both;}
+.rtec-link{color:#1877F2 !important;font-weight:900;text-decoration:underline;text-underline-offset:3px;transition:opacity .2s;}
+.rtec-link:hover{opacity:.8;color:#0F5FCC !important;}
+.rtec-copy{font-size:11.5px;color:#7a6a55;font-weight:600;direction:ltr;text-align:center;animation:fadeInUp 1s ease-out .9s both;}
 @media (max-width:480px){
   .rtec-credit{padding:8px 16px 8px 10px;gap:10px;border-radius:18px;}
   .rtec-credit .rtec-logo{width:68px;height:38px;padding-right:10px;}
@@ -275,7 +275,7 @@ body{overflow-x:visible;}
   padding:9px 16px 9px 12px; border-radius:60px;
   background:linear-gradient(135deg,var(--france-blue),var(--france-blue-dark));
   color:#fff !important; text-decoration:none; font-weight:800; font-size:13px; line-height:1;
-  box-shadow:0 8px 22px rgba(0,85,164,.4);
+  box-shadow:0 8px 22px rgba(90,62,27,.4);
   border:2px solid rgba(255,255,255,.7);
   animation:appBtnFloat 3s ease-in-out infinite;
 }
@@ -287,7 +287,7 @@ body{overflow-x:visible;}
   width:26px; height:26px; border-radius:50%; background:#fff; color:var(--france-blue);
   display:flex; align-items:center; justify-content:center; font-size:13px; flex-shrink:0;
 }
-.app-dl:hover{ filter:brightness(1.08); box-shadow:0 12px 28px rgba(0,85,164,.55); }
+.app-dl:hover{ filter:brightness(1.08); box-shadow:0 12px 28px rgba(90,62,27,.55); }
 @media (max-width:480px){
   .app-dl{ bottom:12px; left:12px; font-size:12px; padding:8px 14px 8px 10px; }
   .app-dl .app-dl-ic{ width:24px; height:24px; font-size:12px; }
@@ -331,7 +331,7 @@ body{overflow-x:visible;}
   <a class="rtec-logo-link" href="https://www.facebook.com/share/1A6XxF6fVm/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="صفحة R-Tec على فيسبوك"><img class="rtec-logo" src="rtec-logo.jpg" alt="R-Tec AI Company" width="84" height="44" /></a>
   <div class="rtec-text">
     <div class="rtec-line1">Designed &amp; Developed by <a class="rtec-link" href="https://www.facebook.com/share/1A6XxF6fVm/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">R-Tec</a></div>
-    <div class="rtec-line2">Eng. Rafik Mohammed · Eng. Amira Rakha</div>
+    <div class="rtec-line2">Eng. Rafik Mohammed &amp; Eng. Amira Rakha</div>
   </div>
 </div>
 <div class="rtec-copy">© 2026 <a class="rtec-link" href="https://www.facebook.com/share/1A6XxF6fVm/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">R-Tec</a>. All rights reserved.</div>

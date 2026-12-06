@@ -76,14 +76,3 @@ body { align-items: flex-start; }
 @media (min-width: 1200px) {
   .container { max-width: 600px; }
 }
-
-/* ---------- شريط العنوان ثابت في أعلى الصفحة (api.js بيضيف الكلاس hdr-fixed ويحط فراغ بنفس الارتفاع) ---------- */
-html.hdr-fixed .header {
-  position: fixed !important;
-  top: 0; left: 0; right: 0;
-  width: 100%;
-  z-index: 1000;
-  padding-top: max(14px, env(safe-area-inset-top));   /* ماتتغطّاش بنوتش الآيفون */
-}
-html.hdr-fixed { scroll-padding-top: var(--header-h, 80px); }   /* التمرير لعنصر ما يخبّيهوش الشريط */
-#headerSpacer { width: 100%; pointer-events: none; }
